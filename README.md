@@ -1,2 +1,3 @@
 # data-analytics-projects
-Collection of Data Analytics Projects including Sales, Healthcare, Car Price Prediction, and Student Performance
+This project analyzes sales data to identify trends, customer behavior, and product performance.
+
